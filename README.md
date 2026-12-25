@@ -1,5 +1,25 @@
 # Krikbuzz Live
 
+## 🚀 Live Demo
+
+**Krikbuzz Live is deployed and available online!**
+
+🌐 **Live Website:** https://krikbuzz-live-one-psi.vercel.app
+
+⚙️ **Backend API:** https://krikbuzz-live-mmk2.onrender.com
+
+💚 **API Health Check:** https://krikbuzz-live-mmk2.onrender.com/api/health
+
+### Features
+- Live cricket scoreboard and ball-by-ball updates
+- Real-time WebSocket connection
+- AI-powered cricket commentary
+- Match predictions and leaderboard
+- Fan chat
+- Ask the Match AI assistant
+- JWT authentication
+
+
 A full-stack, real-time cricket match centre built with React, Express, MongoDB, native WebSockets (`ws`), JWT authentication and optional Groq AI.
 
 ## Features
